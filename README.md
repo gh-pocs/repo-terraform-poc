@@ -1,2 +1,3 @@
-# repo-terraform-poc
-This is an example repository created with Terraform.
+# Terraform GitHub POC
+
+This repository was created and managed using Terraform.
